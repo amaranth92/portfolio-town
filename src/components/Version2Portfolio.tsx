@@ -57,13 +57,14 @@ const travelPhotoUrl = `${assetBaseUrl}assets/patagonia-wallpaper.jpg`;
 const topicOrder: Topic[] = ['about', 'career', 'side', 'skills', 'fun', 'contact'];
 const careerMilestones = portfolioTimeline
   .filter((milestone) => milestone.category === 'company')
-  .sort((a, b) => Number(b.year.slice(0, 4)) - Number(a.year.slice(0, 4)));
+  .sort((a, b) => Number(b.year.includes('present')) - Number(a.year.includes('present')) || Number(b.year.slice(0, 4)) - Number(a.year.slice(0, 4)));
 const aussieProductIcons = [
   { title: 'Neon Tower', src: 'https://aussie-pus.pages.dev/neonTower.png' },
   { title: 'Neon Bricks', src: 'https://aussie-pus.pages.dev/neonBricks.png' },
   { title: 'Neon Drift: Arcflare', src: 'https://aussie-pus.pages.dev/arcflare_logo.png' },
   { title: 'Car Out Puzzle', src: 'https://aussie-pus.pages.dev/carOutPuzzle.png' },
-  { title: 'Decernum', src: 'https://aussie-pus.pages.dev/decernum/assets/icon.png' }
+  { title: 'Decernum', src: 'https://aussie-pus.pages.dev/decernum/assets/icon.png' },
+  { title: 'Lawmaker Idle', src: 'https://aussie-pus.pages.dev/lawmakerIdle.png' }
 ];
 const skillGroups = [
   {
@@ -114,7 +115,7 @@ const copy: Record<Locale, Copy> = {
         question: 'Who are you?',
         title: 'Stability-minded developer who keeps learning current tools',
         answer:
-          "Hi, I am Kim Seongkyung, a Java web developer based in Seoul with 6 years 8 months of commercial experience. I majored in Computer Information Engineering at Korea National University of Transportation, worked on projects for LG U+, SK hynix, and the Korea Institute of Drug Safety & Risk Management, and managed/developed systems at CareerCare's IT Research Institute.",
+          "Hi, I am Kim Seongkyung, a Java web developer based in Seoul with 6+ years of commercial experience. I majored in Computer Information Engineering at Korea National University of Transportation and worked on projects for LG U+, SK hynix, and the Korea Institute of Drug Safety & Risk Management. I am open to employer-sponsored opportunities in Australia.",
         bullets: [
           'What about you? What brings you here?'
         ]
@@ -129,7 +130,8 @@ const copy: Record<Locale, Copy> = {
           '2017-2019: Bogo Information System, LG U+ shared modules and WebSquare screens.',
           '2019-2023: CareerCare, CANDI maintenance, Java migration, BusinessPeople web/app and AWS deployment.',
           '2025: Ourcom, SK hynix ethics management backend and multilingual web screens.',
-          '2026: InhouseSoft, Korea Institute of Drug Safety & Risk Management project with Spring Boot + React platform improvements.'
+          '2026: InhouseSoft, Korea Institute of Drug Safety & Risk Management project with Spring Boot + React platform improvements.',
+          '2026.08-present: YESHIN (예신정보기술), Spatial Information Quality Management Service project.'
         ]
       },
       side: {
@@ -137,12 +139,14 @@ const copy: Record<Locale, Copy> = {
         question: 'Show me your side projects',
         title: 'Automation, game, and AI app side projects',
         answer:
-          'Outside work, I keep side projects that can be explained with clear public material or real working context: Aussie Pus game production, Nagalttae for the Toss In-App environment, the Photo EXIF Sorter automation tool, and Decody, an AI app for pet behavior translation and short clip subtitles/dubbing.',
+          'Outside work, I build mobile games, practical apps, and automation tools: Aussie Pus Studio, ExifTrail, Riprova, Fierrito, Nagalttae, and Decody.',
         bullets: [
           'Aussie Pus Studio games: https://aussie-pus.pages.dev/',
+          'ExifTrail: local-first travel route videos from photo metadata.',
+          'Riprova and Fierrito: singing practice and offline workout log apps.',
           'Nagalttae: Toss In-App mobile flow project.',
           'Photo EXIF Sorter: Python automation for travel photo organization.',
-          'Decody: AI app for translating pet behavior from photos, videos, and audio, with subtitle and voice dubbing support for short clips.'
+          'Decody: playful AI-assisted interpretations and subtitle videos for short dog and cat clips.'
         ]
       },
       skills: {
@@ -173,7 +177,7 @@ const copy: Record<Locale, Copy> = {
         question: 'How can recruiters contact you?',
         title: 'Open to backend, web, system, and network roles',
         answer:
-          "Here are my contact details. I am open to backend, web, system, and network roles in Seoul, and I would be happy to chat.",
+          "Here are my contact details. I am open to backend and web roles in Seoul and employer-sponsored opportunities in Australia.",
         bullets: ["What's on your mind?"]
       }
     }
@@ -203,7 +207,7 @@ const copy: Record<Locale, Copy> = {
         question: '어떤 개발자인가요?',
         title: '안정성을 중요시하며 최신 기술을 꾸준히 학습하는 개발자',
         answer:
-          '안녕하세요. 저는 서울에서 일하는 Java 웹개발자 김성경입니다. 총 6년 8개월의 실무 경험을 가지고 있고, 한국교통대학교 컴퓨터정보공학과를 전공했습니다. LG U+, SK하이닉스, 한국의약품안전관리원 프로젝트를 수행했고, 커리어케어 정보기술연구소에서는 사내 시스템을 관리·개발했습니다.',
+          '안녕하세요. 저는 서울에서 일하는 경력 6년 이상의 Java 웹개발자 김성경입니다. 한국교통대학교 컴퓨터정보공학과를 전공했으며, LG U+, SK하이닉스, 한국의약품안전관리원 프로젝트를 수행했습니다. 호주 기업의 비자 스폰서 채용 기회에도 열려 있습니다.',
         bullets: [
           '어떤 점이 궁금해서 오셨나요?'
         ]
@@ -226,12 +230,14 @@ const copy: Record<Locale, Copy> = {
         question: '사이드 프로젝트를 보여주세요',
         title: '자동화, 게임, AI 앱 사이드 프로젝트',
         answer:
-          '업무 외 프로젝트 중 실제로 설명 가능한 작업 맥락이나 공개 자료가 있는 항목을 중심으로 정리했습니다. Aussie Pus 게임 제작, 토스 인앱 환경의 나갈때, 여행 사진 정리 자동화 도구, 반려동물 행동 번역과 숏폼 자막/더빙을 돕는 Decody AI 앱을 담았습니다.',
+          '업무 외에도 Aussie Pus Studio, ExifTrail, Riprova, Fierrito, 나갈때, Decody 등 모바일 게임과 실용 앱, 자동화 도구를 만들고 있습니다.',
         bullets: [
           'Aussie Pus Studio 게임: https://aussie-pus.pages.dev/',
+          'ExifTrail: 사진 메타데이터를 활용한 로컬 우선 여행 경로 영상.',
+          'Riprova와 Fierrito: 노래 연습 앱과 오프라인 운동 기록 앱.',
           '나갈때: 토스 인앱 환경에서 만든 모바일 흐름 프로젝트.',
           'Photo EXIF Sorter: 여행 사진 정리를 위한 Python 자동화 도구.',
-          'Decody: 사진, 영상, 오디오 속 반려동물 행동을 번역하고 짧은 클립용 자막과 음성 더빙을 만드는 AI 앱.'
+          'Decody: 짧은 강아지·고양이 영상에 AI 행동 해석과 재미있는 자막 영상을 제공하는 앱.'
         ]
       },
       skills: {
@@ -262,7 +268,7 @@ const copy: Record<Locale, Copy> = {
         question: '어떻게 연락하면 되나요?',
         title: '백엔드, 웹, 시스템, 네트워크 직무를 희망합니다',
         answer:
-          '연락 가능한 정보는 위 카드에 정리했습니다. 서울 전지역의 백엔드, 웹, 시스템, 네트워크 직무 기회를 열어두고 있으며 편하게 이야기 나누고 싶습니다.',
+          '연락 가능한 정보는 위 카드에 정리했습니다. 서울의 백엔드·웹 직무와 호주 기업의 비자 스폰서 채용 기회에 열려 있습니다.',
         bullets: ['어떤 이야기가 궁금하신가요?']
       }
     }
@@ -1240,6 +1246,9 @@ function ProjectGlyph({ projectId }: { projectId: string }) {
     nagalttae: `${assetBaseUrl}assets/nagalttae-logo.png`,
     'photo-sorter': `${assetBaseUrl}assets/photo-sorter-icon.svg`,
     'photo-weave': `${assetBaseUrl}assets/photoweave-icon.png`,
+    exiftrail: 'https://amaranth92.github.io/exiftrail/assets/brand/satgat-icon.png',
+    riprova: 'https://aussie-pus.pages.dev/riprova_icon.png',
+    fierrito: 'https://aussie-pus.pages.dev/fierrito_icon.png',
     'premium-qr-generator': `${assetBaseUrl}assets/qr-generator-icon.svg`,
     'smart-text-analyzer': `${assetBaseUrl}assets/text-analyzer-icon.svg`,
     'salt-bread-tycoon': `${assetBaseUrl}assets/salt-bread-toss-logo.png`,

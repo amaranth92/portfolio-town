@@ -51,10 +51,10 @@ export const profile = {
   name: 'Backend / Web Developer',
   headline: 'Java web developer with operational stability and improvement experience',
   location: 'Seoul, South Korea',
-  experience: '6 years 8 months',
+  experience: '6+ years',
   contact: {
     email: 'bible_kim@nate.com',
-    note: 'Available for backend developer, web developer, system engineer, and network engineer roles.'
+    note: 'Open to backend and web roles in Seoul and employer-sponsored opportunities in Australia.'
   },
   links: [
     { label: 'Aussie Pus Studio', url: 'https://aussie-pus.pages.dev/' },
@@ -64,8 +64,8 @@ export const profile = {
     name: '백엔드 / 웹 개발자',
     headline: '운영 안정성과 개선 경험을 갖춘 Java 웹개발자',
     location: '서울, 대한민국',
-    experience: '총 경력 6년 8개월',
-    contactNote: '백엔드, 웹 개발, 시스템 엔지니어, 네트워크 엔지니어 직무를 희망합니다.'
+    experience: '총 경력 6년 이상',
+    contactNote: '서울의 백엔드·웹 직무와 호주 기업의 비자 스폰서 채용 기회를 희망합니다.'
   }
 };
 
@@ -74,27 +74,27 @@ export const personalProjects: PersonalProject[] = [
     id: 'aussie-pus',
     year: '2026',
     title: 'Aussie Pus Studio',
-    category: 'Side Project / Web Games',
+    category: 'Independent App & Game Studio',
     portfolioGroup: 'web',
-    shortDesc: 'A collection of browser and mobile-friendly games released as a personal game studio site.',
+    shortDesc: 'An independent studio publishing mobile games and practical apps.',
     demoUrl: 'https://aussie-pus.pages.dev/',
-    tags: ['JavaScript', 'Canvas', 'Game UI', 'Mobile Web'],
+    tags: ['Mobile Games', 'Apps', 'Product Development'],
     isPrivateRepo: true,
     process: {
-      background: 'Built to keep experimenting with small playable ideas outside enterprise work.',
-      architecture: 'Created browser-first games with lightweight rendering, direct input handling, and responsive layouts.',
-      troubleshooting: 'Iterated on mobile control size, performance, and asset loading so the games could be tested quickly on phones.',
-      outcome: 'Published a public game hub that can be linked from the portfolio and expanded with new experiments.'
+      background: 'Built to develop and share independent game and app ideas outside enterprise work.',
+      architecture: 'Brings mobile games and practical tools together on a public studio website.',
+      troubleshooting: 'Presents products by category with direct links to their store pages.',
+      outcome: 'Published a studio site showcasing mobile games, an AI app, and desktop and mobile utilities.'
     },
     ko: {
       title: 'Aussie Pus Studio',
-      category: '사이드 프로젝트 / 웹 게임',
-      shortDesc: '개인 게임 스튜디오 형태로 브라우저와 모바일에서 테스트 가능한 게임들을 모아둔 사이트입니다.',
+      category: '개인 앱·게임 스튜디오',
+      shortDesc: '모바일 게임과 실용 앱을 개발하고 소개하는 개인 스튜디오입니다.',
       process: {
-        background: '업무 외에도 직접 플레이 가능한 작은 아이디어를 계속 실험하기 위해 만들었습니다.',
-        architecture: '가벼운 렌더링, 직접 입력 처리, 반응형 레이아웃을 중심으로 브라우저 게임을 구성했습니다.',
-        troubleshooting: '모바일 조작 크기, 성능, 에셋 로딩을 반복 조정해 휴대폰에서도 빠르게 테스트할 수 있게 했습니다.',
-        outcome: '포트폴리오에서 연결 가능한 공개 게임 허브를 만들었고, 이후 프로젝트를 계속 추가할 수 있는 기반을 마련했습니다.'
+        background: '업무 외에 게임과 앱 아이디어를 직접 개발하고 공유하기 위해 만들었습니다.',
+        architecture: '모바일 게임과 실용 도구를 공개 스튜디오 웹사이트에서 함께 소개합니다.',
+        troubleshooting: '제품을 분류하고 각 스토어 페이지로 바로 연결했습니다.',
+        outcome: '모바일 게임, AI 앱, 데스크톱 및 모바일 유틸리티를 소개하는 스튜디오 사이트를 운영합니다.'
       }
     }
   },
@@ -310,6 +310,86 @@ export const personalProjects: PersonalProject[] = [
     }
   },
   {
+    id: 'exiftrail',
+    year: '2026',
+    title: 'ExifTrail',
+    category: 'Android & Web App',
+    portfolioGroup: 'apps',
+    shortDesc: 'A local-first app that turns GPS-tagged travel photos into animated route videos.',
+    githubUrl: 'https://github.com/amaranth92/exiftrail',
+    demoUrl: 'https://amaranth92.github.io/exiftrail/',
+    tags: ['Android', 'React', 'TypeScript', 'EXIF', 'OpenStreetMap'],
+    process: {
+      background: 'Created to reconstruct travel routes from photos without maintaining a continuous location history.',
+      architecture: 'Reads photo timestamps and GPS locally, sorts route points, draws a map, and exports a vertical video.',
+      troubleshooting: 'Skips photos without usable GPS and filters duplicate points and suspicious jumps.',
+      outcome: 'Published an open-source web demo and a directly downloadable Android build.'
+    },
+    ko: {
+      title: 'ExifTrail',
+      category: '안드로이드·웹 앱',
+      shortDesc: 'GPS가 담긴 여행 사진을 바탕으로 이동 경로 영상을 만드는 로컬 우선 앱입니다.',
+      process: {
+        background: '위치 기록을 계속 수집하지 않고 여행 사진으로 이동 경로를 되살리기 위해 만들었습니다.',
+        architecture: '기기에서 사진의 촬영 시각과 GPS를 읽고 경로를 지도에 그려 세로 영상으로 내보냅니다.',
+        troubleshooting: 'GPS가 없는 사진은 건너뛰고 중복 지점과 비정상적인 이동을 필터링합니다.',
+        outcome: '오픈소스 웹 데모와 직접 다운로드할 수 있는 안드로이드 앱을 공개했습니다.'
+      }
+    }
+  },
+  {
+    id: 'riprova',
+    title: 'Riprova',
+    category: 'Singing Practice App',
+    portfolioGroup: 'apps',
+    shortDesc: 'A singing practice app for slowing accompaniment, looping passages, changing key, and recording.',
+    demoUrl: 'https://apps.apple.com/us/app/riprova/id6821969350',
+    tags: ['iOS', 'Audio', 'Music Practice'],
+    process: {
+      background: 'Created to help singers practice difficult passages at their own pace.',
+      architecture: 'Combines tempo adjustment, passage loops, transposition, and recording in a practice workflow.',
+      troubleshooting: 'Supports slower practice while keeping the accompaniment at the same pitch.',
+      outcome: 'Available on the App Store for iPhone and iPad.'
+    },
+    ko: {
+      title: 'Riprova',
+      category: '노래 연습 앱',
+      shortDesc: '반주 속도 조절, 구간 반복, 키 변경, 녹음을 지원하는 노래 연습 앱입니다.',
+      process: {
+        background: '어려운 구간을 각자의 속도에 맞춰 반복 연습할 수 있도록 만들었습니다.',
+        architecture: '속도 조절, 구간 반복, 조옮김, 녹음을 하나의 연습 흐름으로 묶었습니다.',
+        troubleshooting: '음높이를 유지한 채 반주를 느리게 재생할 수 있습니다.',
+        outcome: 'iPhone과 iPad용 앱으로 App Store에 공개했습니다.'
+      }
+    }
+  },
+  {
+    id: 'fierrito',
+    title: 'Fierrito',
+    category: 'Workout Log App',
+    portfolioGroup: 'apps',
+    shortDesc: 'An offline workout log with training programs, progress charts, and file backup.',
+    demoUrl: 'https://apps.apple.com/us/app/fierrito-workout-log/id6828898749',
+    tags: ['iOS', 'Fitness', 'Offline'],
+    process: {
+      background: 'Built as a simple way to record and follow strength training.',
+      architecture: 'Combines workout programs, automatic progression, charts, and file backup.',
+      troubleshooting: 'Keeps the workout log usable offline without requiring an account.',
+      outcome: 'Available on the App Store for iPhone and iPad.'
+    },
+    ko: {
+      title: 'Fierrito',
+      category: '운동 기록 앱',
+      shortDesc: '운동 프로그램, 진행 차트, 파일 백업을 지원하는 오프라인 운동 기록 앱입니다.',
+      process: {
+        background: '근력 운동을 간단히 기록하고 꾸준히 이어갈 수 있도록 만들었습니다.',
+        architecture: '운동 프로그램, 자동 중량 진행, 차트, 파일 백업을 결합했습니다.',
+        troubleshooting: '계정 없이 오프라인에서도 운동을 기록할 수 있도록 구성했습니다.',
+        outcome: 'iPhone과 iPad용 앱으로 App Store에 공개했습니다.'
+      }
+    }
+  },
+  {
     id: 'photo-weave',
     title: 'PhotoWeave Resize Stitch',
     category: 'Mac App',
@@ -418,24 +498,25 @@ export const personalProjects: PersonalProject[] = [
     title: 'Decody',
     category: 'AI Application',
     portfolioGroup: 'apps',
-    shortDesc: 'AI app that translates pet behavior from photos, videos, and audio, then helps create subtitles and voice dubbing for short clips.',
+    shortDesc: 'An AI app that turns short dog and cat videos into playful behavior interpretations and subtitle videos.',
+    demoUrl: 'https://apps.apple.com/us/app/decody/id6772096845',
     githubUrl: 'https://github.com/amaranth92/portfolio-projects/blob/master/docs/decody.md',
-    tags: ['AI', 'Pet Behavior', 'Subtitle', 'Voice Dubbing'],
+    tags: ['AI', 'Pet Behavior', 'Video', 'Subtitles'],
     process: {
       background: 'Started as a practical AI product idea from Aussie Pus Studio: making pet behavior easier for owners to understand.',
-      architecture: 'Designed around photo, video, and audio inputs, with AI interpretation plus short-form subtitle and dubbing output.',
+      architecture: 'Analyzes a selected short video segment and presents an AI-assisted interpretation as a subtitle video.',
       troubleshooting: 'Focused on keeping the output understandable instead of technical, so users can quickly read or reuse the result.',
-      outcome: 'Positioned Decody as a lightweight AI app for pet behavior translation and short clip localization.'
+      outcome: 'Published an app for playful, reference-only interpretations of visible dog and cat behavior.'
     },
     ko: {
       title: 'Decody',
       category: 'AI 앱',
-      shortDesc: '사진, 영상, 오디오 속 반려동물 행동을 사람이 이해할 수 있는 언어로 번역하고 짧은 클립용 자막과 음성 더빙을 만드는 AI 앱입니다.',
+      shortDesc: '짧은 강아지·고양이 영상을 재미있는 AI 행동 해석과 자막 영상으로 만드는 앱입니다.',
       process: {
         background: 'Aussie Pus Studio에서 반려동물의 행동을 보호자가 더 쉽게 이해할 수 있도록 만든 AI 제품 아이디어입니다.',
-        architecture: '사진, 영상, 오디오 입력을 바탕으로 행동을 해석하고, 숏폼 클립에 쓸 수 있는 자막과 더빙 결과를 만드는 흐름으로 구성했습니다.',
+        architecture: '선택한 짧은 영상 구간을 분석하고 AI가 보조한 해석을 자막 영상으로 제공합니다.',
         troubleshooting: '기술적인 설명보다 사용자가 바로 이해하고 활용할 수 있는 문장과 결과물에 집중했습니다.',
-        outcome: 'Decody를 반려동물 행동 번역과 짧은 클립 현지화를 돕는 가벼운 AI 앱으로 정리했습니다.'
+        outcome: '강아지와 고양이의 보이는 행동을 재미로 해석해 보여주는 앱으로 공개했습니다.'
       }
     }
   }
@@ -591,13 +672,30 @@ export const portfolioTimeline: PortfolioMilestone[] = [
     }
   },
   {
+    id: 'yeshin',
+    year: '2026.08-present',
+    title: 'YESHIN (예신정보기술)',
+    subtitle: 'Manager, Spatial Information Quality Management Service Project',
+    category: 'company',
+    chapterTheme: 'modern',
+    summary: 'Currently working on a project for the Spatial Information Quality Management Service.',
+    details: ['Manager at YESHIN (예신정보기술), working on the Spatial Information Quality Management Service project.'],
+    skills: ['Web Development'],
+    ko: {
+      title: '예신정보기술',
+      subtitle: '과장, 공간정보품질관리원 프로젝트',
+      summary: '공간정보품질관리원 프로젝트에 참여하고 있습니다.',
+      details: ['예신정보기술 과장으로 공간정보품질관리원 프로젝트에 참여하고 있습니다.']
+    }
+  },
+  {
     id: 'contact',
     year: 'Contact',
     title: 'Contact & Summary',
     subtitle: 'Backend / Web Developer',
     category: 'project',
     chapterTheme: 'contact',
-    summary: 'Open to backend developer, web developer, system engineer, and network engineer roles in Seoul.',
+    summary: 'Open to backend and web roles in Seoul and employer-sponsored opportunities in Australia.',
     details: [
       'Core stack: Java, Spring Boot, React, JavaScript, MyBatis, MSSQL, Oracle, PostgreSQL, AWS.',
       'GitHub: https://github.com/amaranth92',
@@ -607,7 +705,7 @@ export const portfolioTimeline: PortfolioMilestone[] = [
     ko: {
       title: '연락 및 요약',
       subtitle: '백엔드 / 웹 개발자',
-      summary: '서울 지역 백엔드 개발자, 웹 개발자, 시스템 엔지니어, 네트워크 엔지니어 직무를 희망합니다.',
+      summary: '서울의 백엔드·웹 직무와 호주 기업의 비자 스폰서 채용 기회를 희망합니다.',
       details: ['주요 스택: Java, Spring Boot, React, JavaScript, MyBatis, MSSQL, Oracle, PostgreSQL, AWS.', 'GitHub: https://github.com/amaranth92', 'Aussie Pus Studio: https://aussie-pus.pages.dev/']
     }
   }
