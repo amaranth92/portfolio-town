@@ -52,6 +52,9 @@ npm run build
 ## Deploy
 
 The static production build is published through the `gh-pages` branch.
+Publish the entire `dist/` output together. The build copies its generated
+`index.html` to the English, Korean, chat, and 404 entry points so that
+all URLs load the same release.
 
 ```bash
 npm run build
